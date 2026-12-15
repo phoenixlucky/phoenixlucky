@@ -131,13 +131,13 @@ A five-lens strategy framework — essence, conditions, gains and losses, sequen
 
 - [clean_safe_plus](https://github.com/phoenixlucky/clean_safe_plus) — Rust/Tauri Windows C/D cleanup and disk analysis
 - [WeiScheduler](https://github.com/phoenixlucky/WeiScheduler) — lightweight Python scheduler with six themes
-- [query-canvas](https://github.com/phoenixlucky/query-canvas) — Tauri 2 + Vue 3 SQL data workbench
+- query-canvas — Tauri 2 + Vue 3 SQL data workbench · 私有项目
 - [wei-data-shu](https://github.com/phoenixlucky/wei-data-shu) — Python office and data automation toolkit
-- [taExPr](https://github.com/phoenixlucky/taExPr) — personal investment dashboard with Vue and Python
+- taExPr — personal investment dashboard with Vue and Python · 私有项目
 - [AutomaticPPT](https://github.com/phoenixlucky/AutomaticPPT) — automated PPT generation
 - [paddleocr-node](https://github.com/phoenixlucky/paddleocr-node) — Node.js PaddleOCR for PDF and image text
-- [EvaluationSpiders](https://github.com/phoenixlucky/EvaluationSpiders) — retail review scraping tools
-- [CrawlerCollection](https://github.com/phoenixlucky/CrawlerCollection) — a collection of crawlers
+- EvaluationSpiders — retail review scraping tools · 私有项目
+- CrawlerCollection — a collection of crawlers · 私有项目
 
 **📜 Strategy & classics**
 
